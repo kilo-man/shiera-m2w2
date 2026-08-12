@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Filter</title>
+</head>
+<body>
+    <h1>Movie List</h1>
+
+    <input id="search" type="text" placeholder="Search by title..." />
+
+    <select id="genre-filter">
+      <option value="all">All</option>
+      <option value="sci-fi">Sci-Fi</option>
+      <option value="thriller">Thriller</option>
+      <option value="crime">Crime</option>
+      <option value="drama">Drama</option>
+      <option value="action">Action</option>
+      <option value="comedy">Comedy</option>
+      <option value="romance">Romance</option>
+    </select>
+
+    <button id="sort-btn">Top Rated</button>
+
+    <ul id="movie-list"></ul>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
